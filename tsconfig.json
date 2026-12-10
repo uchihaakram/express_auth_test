@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "types":["node"],
+    "target": "es2025",
+    "module": "commonjs",
+    "esModuleInterop": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "forceConsistentCasingInFileNames": true
+  }
+}
